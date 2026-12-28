@@ -1,11 +1,8 @@
 name: workflow
 
+# Deploys to AWS only when started by hand: Actions > workflow > Run workflow
 on:
-  push:
-    branches:
-      - main
-    paths-ignore:
-      - 'README.md'
+  workflow_dispatch:
 
 permissions:
   id-token: write
