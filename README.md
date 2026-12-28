@@ -37,7 +37,7 @@ The simplest model won. Reading and writing scores have a mostly straight-line r
 | Web app | `application.py` |
 | Build and deploy to AWS | `Dockerfile`, `.github/workflows/main.yml` |
 
-The training pipeline encodes the features slightly differently from the notebook. It also picks linear regression, with a test R² of 0.879, and saves it in `artifacts/`.
+The training pipeline also picks linear regression, with a test R² of 0.879, and saves it in `artifacts/`.
 
 ## Limitations and next steps
 
